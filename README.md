@@ -6,6 +6,8 @@ E-s-all-in-one packages a set of frequently used scripts into a single applicati
 
 ## Features
 
+## Currently putting up some finishing touches
+
 | Tool | Description |
 |:--|:--|
 | **Archive to PDF** | Converts 7z and ZIP archives to PDF, with optional compression |
