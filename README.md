@@ -1,10 +1,22 @@
-**# E-s-all-in-one
-**
-A collection of short scripts I use to automate everyday tasks, packaged into one app. 
+# E-s-all-in-one
 
-**Includes: **
-- 7z/ZIP to PDF with togglable compression 
-- PDF merger
-- Mass file extractor
-- PDF organizer by page count
+**A desktop-style hub for everyday file automation tasks.**
 
+E-s-all-in-one packages a set of frequently used scripts into a single application, so each tool can be launched from one central interface.
+
+## Features
+
+| Tool | Description |
+|:--|:--|
+| **Archive to PDF** | Converts 7z and ZIP archives to PDF, with optional compression |
+| **PDF Merger** | Combines multiple PDF files into one |
+| **Bulk Extractor** | Extracts multiple files in a single operation |
+| **PDF Organizer** | Organizes PDFs by page count |
+
+## Getting Started
+
+_Setup instructions coming soon._
+
+## Author
+
+ewang195
