@@ -15,6 +15,7 @@ Keep these in the same folder, with these exact names:
 | `SORT.py` | Sorts PDFs into folders by page count |
 | `PDF.py` | Converts archives of images into PDFs |
 | `EXTRACT_ZIPS.py` | Extracts archives, then deletes them |
+| `content.py` | Lists a folder’s contents, including sub dirs, in a text file |
 
 
 ## Getting Started
@@ -50,12 +51,12 @@ Click **Run** next to a tool. **Stop** force-closes it, which can leave unfinish
 Add at least two PDFs, arrange them with **Up**, **Down** or by dragging, then click **Merge PDFs**. Encrypted PDFs are not supported.
 
 ### Sort PDFs by page count
-Choose an input and an output folder. PDFs are **moved** (not copied) into `0-50_pages`, `51-100_pages` or `101+_pages`. A file with the same name in the destination can be overwritten. Subfolders are not scanned.
+Choose an input and an output folder. Set the page ranges with **Add category**, **Remove** and **Reset to default** (the default folders are `0-50_pages`, `51-100_pages` and `101+_pages`). PDFs are **moved** (not copied). A file whose name already exists gets a number added. Ranges are not saved between runs. Subfolders are not scanned.
 
 ### Image archives to PDF
-Choose a folder of ZIP, 7Z or RAR files, then an output folder. Each archive becomes one PDF, with images resized (longest side 1284 px at most) and saved as JPEG (quality 60). Existing PDFs are skipped, and failed archives are listed in `failed.txt`.
+Choose a folder of ZIP, 7Z or RAR files and an output folder, set the **Compression** slider, then click **Start**. Each archive becomes one PDF, with images resized (longest side 1284 px at most) and saved as JPEG. Compression runs from 0 (quality 95) to 100 (quality 5); the default, 39, is quality 60. Existing PDFs are skipped, and failed archives are listed in `failed.txt`.
 
-The progress window does not close by itself. Click **Stop** in the launcher after it shows "Done!".
+When it shows "Done!", click **Close**.
 
 ### Extract archives
 Choose a folder. ZIP, WAR and TAR-type files in it **and all its subfolders** are extracted into a folder beside each archive.
@@ -63,6 +64,9 @@ Choose a folder. ZIP, WAR and TAR-type files in it **and all its subfolders** ar
 **Warning:** each archive is permanently deleted after it extracts successfully. Test on a copy first, and only extract archives you trust.
 
 If the destination folder already exists, the archive is skipped. A failed extraction can leave a partial folder behind; remove it before trying again.
+
+### Export directory contents
+Choose a folder. The names of all files and folders in it, including subfolders, are saved to `directory_contents.txt` inside that folder.
 
 ## Author
 
