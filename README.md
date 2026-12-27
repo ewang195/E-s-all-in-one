@@ -2,7 +2,7 @@
 
 **A desktop-style hub for everyday file automation tasks.**
 
-E-s-all-in-one packages a set of frequently used scripts into a single application, so each tool can be launched from one central interface.
+E-s-all-in-one packages a set of (my) frequently used scripts into a single application, so each tool can be launched from one central interface.
 
 ## Features
 
