@@ -6,7 +6,7 @@ E-s-all-in-one packages a set of frequently used scripts into a single applicati
 
 ## Features
 
-_Currently putting up some finishing touches_
+_Currently putting up some finishing touches, release soon_
 
 | Tool | Description |
 |:--|:--|
